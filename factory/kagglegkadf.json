@@ -1,0 +1,15 @@
+{
+	"name": "kagglegkadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6bf262ab-1eb5-4810-a642-3b43fd016737",
+		"tenantId": "37b84ab0-dab2-46b2-9e12-5d5b7852cf8f"
+	}
+}
